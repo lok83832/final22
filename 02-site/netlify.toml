@@ -1,0 +1,4 @@
+[build]
+  command = "node build.cjs"
+  publish = "dist"
+  functions = "netlify/functions"
