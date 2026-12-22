@@ -887,8 +887,6 @@ body:has(.measure-note:not([hidden])) #booking-notice{bottom:calc(80px + env(saf
 .review-list article div{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:19px}
 .review-list article span{color:#e79b13;letter-spacing:2px;font:18px Arial,sans-serif}
 .review-list blockquote{font-size:clamp(16px,1.2vw,19px);margin:20px 0 0}
-.review-link{display:table;margin:24px auto 0;border-bottom:1px solid;font-weight:700}
-.review-link:hover{color:var(--muted)}
 @media(max-width:1050px){.review-list{grid-auto-columns:calc((100% - 16px)/2)}}
 @media(max-width:700px){
  .review-list{grid-auto-columns:100%}
